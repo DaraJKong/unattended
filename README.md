@@ -104,6 +104,11 @@ ln -s "$PWD" ~/.claude/skills/unattended
 
 Every saved edit and every branch switch is then live at once, so try larger changes in a separate `git worktree`.
 
+## Related skills
+
+- [unattended-short-film](https://github.com/DaraJKong/unattended-short-film): Claude makes an original animated short film of its own in a session of many hours, protected the same way. This skill was built from it.
+- [score-studio](https://github.com/DaraJKong/score-studio): Claude composes music of its own as written notation, and judges it without hearing it. In a run, its renders go through this skill's detached jobs like any other heavy work.
+
 ## License
 
 [MIT](LICENSE)
